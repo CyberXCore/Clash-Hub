@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "PUBG Mobile",
+    "coverPhoto": "https://i.ibb.co.com/GvB19Z4r/MV5-BODQz-Nz-Jj-Y2-Qt-Y2-Y2-YS00-OWJm-LTlk-ZWMt-Mm-Nm-Mm-E2-NTg1-Mj-Qz-Xk-Ey-Xk-Fqc-Gc-V1-FMjpg-UX10.jpg",
+    "category": "FPS",
+    "ratings": "4.5",
+    "developer": "Krafton",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml"
+  },
+  {
+    "id": "2",
+    "title": "Among Us",
+    "coverPhoto": "https://i.ibb.co.com/gLDmc7cx/among-us-button-fin-1608054673652.jpg",
+    "category": "Strategy",
+    "ratings": "4.2",
+    "developer": "InnerSloth",
+    "description": "Among Us is a multiplayer game about teamwork and betrayal.",
+    "downloadLink": "https://www.innersloth.com/gameAmongUs.php"
+  },
+  {
+    "id": "3",
+    "title": "Call of Duty Mobile",
+    "coverPhoto": "https://i.ibb.co.com/HTxGHWyC/cod-call-of-duty-mobile-is-officially-5-years-old-today-how-v0-zlg7bbp362sd1.webp",
+    "category": "FPS",
+    "ratings": "4.6",
+    "developer": "Activision",
+    "description": "Call of Duty Mobile brings the classic FPS experience to mobile with multiplayer and battle royale modes.",
+    "downloadLink": "https://www.callofduty.com/mobile"
+  },
+  {
+    "id": "4",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/5Wy1vVCZ/unnamed-14.webp",
+    "category": "RPG",
+    "ratings": "4.7",
+    "developer": "miHoYo",
+    "description": "Genshin Impact is an open-world action RPG with stunning visuals, elemental combat, and character switching.",
+    "downloadLink": "https://genshin.hoyoverse.com/en/"
+  },
+  {
+    "id": "5",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/W4NKGsxh/1-6-Uxl-CSE3h-YFH6l-SIHhay-SA.jpg",
+    "category": "Strategy",
+    "ratings": "4.4",
+    "developer": "Supercell",
+    "description": "Build your village, raise a clan, and compete in epic clan wars in Clash of Clans.",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/"
+  },
+  {
+    "id": "6",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/mFrvX3Gv/minecraft-1639513933156.webp",
+    "category": "Sandbox",
+    "ratings": "4.8",
+    "developer": "Mojang",
+    "description": "Minecraft is a sandbox game about placing blocks, exploring, crafting, and surviving in a blocky world.",
+    "downloadLink": "https://www.minecraft.net/"
+  },
+  {
+    "id": "7",
+    "title": "Fortnite",
+    "coverPhoto": "https://i.ibb.co.com/7dVX7p0j/g7i7wawo-Ztsy684c-Sn-Gyc-A-1920-80.jpg",
+    "category": "Battle Royale",
+    "ratings": "4.3",
+    "developer": "Epic Games",
+    "description": "Fortnite is a battle royale game with building mechanics and fast-paced combat.",
+    "downloadLink": "https://www.epicgames.com/fortnite/en-US/home"
+  },
+  {
+    "id": "8",
+    "title": "League of Legends: Wild Rift",
+    "coverPhoto": "https://i.ibb.co.com/d0DJ6D0y/diferencias-wild-rift-league-of-legends.jpg",
+    "category": "MOBA",
+    "ratings": "4.5",
+    "developer": "Riot Games",
+    "description": "Wild Rift brings League of Legends to mobile with fast-paced MOBA battles and strategic gameplay.",
+    "downloadLink": "https://wildrift.leagueoflegends.com/en-us/"
+  },
+  {
+    "id": "9",
+    "title": "Roblox",
+    "coverPhoto": "https://i.ibb.co.com/35LgnHCt/8142-n1f-AL-AC-UF894-1000-QL80.jpg",
+    "category": "Sandbox",
+    "ratings": "4.4",
+    "developer": "Roblox Corporation",
+    "description": "Roblox is an online platform where users can create and play games made by other users.",
+    "downloadLink": "https://www.roblox.com/"
+  },
+  {
+    "id": "10",
+    "title": "Candy Crush Saga",
+    "coverPhoto": "https://i.ibb.co.com/BHyV846t/unnamed.png",
+    "category": "Puzzle",
+    "ratings": "4.2",
+    "developer": "King",
+    "description": "Candy Crush Saga is a match-3 puzzle game with hundreds of levels and addictive gameplay.",
+    "downloadLink": "https://king.com/game/candycrush"
+  },
+  {
+    "id": "11",
+    "title": "Hearthstone",
+    "coverPhoto": "https://i.ibb.co.com/tPchYMsm/hearthstonehow.webp",
+    "category": "Card Game",
+    "ratings": "4.5",
+    "developer": "Blizzard Entertainment",
+    "description": "Hearthstone is a collectible card game set in the Warcraft universe with strategic gameplay.",
+    "downloadLink": "https://playhearthstone.com/"
+  },
+  {
+    "id": "12",
+    "title": "Valorant Mobile",
+    "coverPhoto": "https://i.ibb.co.com/6c2rBLYQ/valorant-b9e5.jpg",
+    "category": "FPS",
+    "ratings": "4.6",
+    "developer": "Riot Games",
+    "description": "Valorant Mobile brings tactical shooting, team-based strategy, and agent abilities to mobile devices.",
+    "downloadLink": "https://playvalorant.com/"
+  }
+]
